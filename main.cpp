@@ -29,9 +29,9 @@ bool scanPort(const string &ip, int port) {
 }
 
 int main() {
-	string base = "192.168.31.";
+	string base = "10.57.166.";
 	vector<int> ports = {8080, 8081, 8082};
-	for (int i = 11; i <= 11; i++) {
+	for (int i = 170; i <= 170; i++) {
 		string ip = base + to_string(i);
 		for (int p : ports) {
 			if (scanPort(ip, p)) {
